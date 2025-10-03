@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alibu Namara Christine - Resume</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background:lightpurple;
+      color:#2c3e50;
+    }
+
+    a {
+      color: #3498db;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .box img {
+      width: 100px;
+      border-radius: 20%;
+      display:block;
+      margin: 0 auto 15px;
+      border: 3px solid #34c5db;
+    }
+
+    .box h2 {
+      font-size: 29px;
+      text-align:left;
+      margin-bottom: 5px;
+      color:purple;
+    }
+
+    .box h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color:orange;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+    }
+
+    .box p {
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 8px 0;
+    }
+    #Ghost{color:greenyellow}
+    .profile-box {
+      display: flex;
+      flex-direction: row;
+      gap: 15px;
+    }
+
+    .box ul {
+      padding-left: 20px;
+    }
+
+    .box ul li {
+      margin-bottom: 6px;
+    }
+  @media (max-width: 768px) {
+      .profile-box {
+        flex-direction:row;
+        align-items: center;
+        text-align:left;
+      }
+      .profile-box h2 {
+        font-size:3Opx;
+        color:rebeccapurple;
+        margin-bottom: 5px;
+      }
+      #Ghost{ 
+        font-size: 20px;
+        margin-bottom:1px;
+        color:blue;
+      }
+
+      .profile-box img {
+        margin-bottom: 0px;
+        width : 120px;
+      }
+      .box h3{font-size: 16px;
+      color:navyblue}
+      a{color:darkorchid}
+      body{background:lightskygreen}
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+      <div class="box profile-box">
+      <img src="Tina.jpeg" alt="Alibu Namara Christine">
+      <div class="profile-info">
+        <h2>Alibu Namara<br>Christine</h2>
+        <h3 id="Tina">DATA SCIENTIST</strong></p>
+      </div>
+    </div>
+    <div class="box">
+      <h3>BIO DATA</h3>
+      <p><b>Age:</b> 21<br>
+         <b>Marital status:</b> Single<br>
+         <b>Religion:</b> Born Again<br>
+         <b>Nationality:</b> Ugandan<br>
+         <b>Sex:</b> Female</p>
+    </div>
+
+    <div class="box">
+      <h3>ADDRESS & CONTACTS</h3>
+      <p>Arua<br>Hospital Cell<br>0761566046<br>0776676656<br>
+        <a href="alibunamarachristine@gmail.com">alibunamarachristine@gmail.com</a><br
+      </p>
+    </div>
+
+    <div class="box">
+      <h3>HOBBIES & INTERESTS</h3>
+      <ul>
+        <li>Travelling</li>
+        <li>Reading story books</li>
+        <li>Cooking</li>
+        <li>Watching movies</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h3>LEADERSHIP</h3>
+      <p><b>Makerere high school miggade</b>: <em>Health Perfect</em></p>
+      <p><b>Y.Y Okot Memorail girls School</b>: <em>News Editor</em></p>
+    </div>
+
+    <div class="box">
+      <h3>EDUCATION BACKGROUND</h3>
+      <p><b>Muni University</b> | P.O.Box 725, Arua<br>
+      Bachelor’s degree in Information system</p>
+      <p><b>Makerere High Schol Miggade</b> | Wakiso<br>
+      Uganda Advanced Certificate of Education</p>
+      <p><b>Y.Y Okot memerical Girls Collage</b> | kitugm<br>
+      Uganda Certificate of Education</p>
+    </div>
+
+    <div class="box">
+      <h3>EXPERIENCES</h3>
+      <p><b>Helped in data entry during Covid 19 </b><br>April 2019 - Dec 2021</p>
+      <p><b>Worked and helped at Trust Vision Stationary</b><br>Jan 2022- update</p>
+    </div>
+
+    <div class="box">
+      <h3>REFEREES</h3>
+      <p><b>Mrs Lucy Oyot</b><br><b>Tel:</b> 0730062610</p>
+      <p><b>Mr Eric Bendict</b><br><b>Tel:</b> 0757089335</p>
+      <p><b>Miss Apio Gloria</b><br><b>Tel:</b> 0763811770</p>
+    </div>
+
+  </div>
+</body>
+</html>
